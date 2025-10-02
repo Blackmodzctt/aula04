@@ -1,0 +1,33 @@
+.container {
+    background-color: sienna;
+    border: 1px solid black;
+    display: flex; /*Ativa o Flexbox*/
+    height: 500px;
+    flex-direction: row; /*"column-reverse" inverte a coluna*/
+
+    /*o "flex-direction: row-reverse" inverte os items da linha da esquerda para direita*/
+
+    gap: 20px; /*cria um espaçamento entre os itens dentro de um flex*/
+    /*justify-content: center;*/ /*Alinhamento horizontal dos items*/
+
+    justify-content: center;
+
+    /*space-around = alinhamento e espaçamento ao redor dos itens*/
+    /*space-between = alinhamento e espaçamento entre os itens*/
+    /*center = alinhamento centralizado no eixo principal*/
+    /*flex-end = alinhamento no final do eixo principal*/
+    /*flex-start = alinhamento no começo do eixo principal*/
+    /*space-evenly =*/
+    /*alinhamento do eixo transversal*/
+
+    align-items: stretch;
+
+    /*align items: center = alinhamento no centro na vertical */
+}
+
+.item {
+    /*flex: auto;*/ /* adaptou o conteudo com container*/
+
+    border: 1px solid black;
+    padding: 30px;
+}
